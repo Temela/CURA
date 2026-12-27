@@ -1,4 +1,6 @@
 
+from pathlib import Path
+
 import streamlit as st
 import pandas as pd
 import seaborn as sns
@@ -11,7 +13,8 @@ st.title("🧓 CURA: Compassion-Driven Health Monitor for Elderly Clergy")
 st.markdown("Track health trends, mood, and reflection insights across elderly clergy in a human-centered, ethical system.")
 
 # Load data
-df = pd.read_csv("cura_45_elderly_health_data.csv")
+DATA = Path(__file__).resolve().parent.parent / "data" / "cura_45_elderly_health_data.csv"
+df = pd.read_csv(DATA)
 df["date"] = pd.to_datetime(df["date"])
 
 # Sidebar filters

@@ -7,83 +7,54 @@
 
 ## ✨ About CURA
 
-**CURA** is a Human-Centered Computing (HCC) initiative that integrates technology, ethics, and pastoral sensitivity to monitor and support the health of elderly clergy. Designed by a Catholic priest and data scientist, it captures not just physical metrics but also emotional and spiritual well-being—offering compassionate care through code.
+**CURA** is a Human-Centered Computing (HCC) initiative that integrates technology, ethics, and pastoral sensitivity to monitor and support the health of elderly clergy. Designed by a Catholic priest and data scientist, it captures not just physical metrics but also emotional and spiritual well-being, offering compassionate care through code.
 
 ---
 
-## 🎯 Project Goals
+## Status
 
-- Provide a health dashboard for elderly religious members  
-- Predict early signs of health deterioration (e.g., cardiovascular issues)  
-- Respect spiritual life and emotional states through daily reflections  
-- Design for accessibility: large font, low-tech interfaces, and voice options  
-- Center care, privacy, and dignity in all AI decisions
+CURA is a prototype. What works today is a Streamlit dashboard and an analysis notebook, both running on synthetic data. No real person's health data is used.
 
----
+**In this repository**
 
-## 🧰 Tools Used
+- A dashboard showing each person's heart rate over time, mood frequency and spiritual reflections
+- A notebook exploring heart rate, blood pressure, mood and activity
+- An ethics whitepaper that sets out the design principles
 
-| Area | Tools |
-|------|-------|
-| **Data Analysis** | Python, Pandas, Matplotlib, Seaborn |
-| **Modeling** | Scikit-learn, GridSearchCV |
-| **Interface** | Streamlit, HTML/CSS (for later deployment) |
-| **Data** | Synthetic dataset for 45 elderly clergy over 60 days |
-| **Ethics** | Catholic Social Teaching + HCC Design Principles |
+**Planned**
+
+- A cardiovascular risk model
+- Voice journaling
+- Large type and low-tech interfaces for older users
 
 ---
 
-## 📊 Key Features
+## 📊 Data (simulated)
 
-- 🧓 Daily logs of mood, heart rate, activity, and spiritual reflections  
-- 📈 Predictive model for cardiovascular risk  
-- 📉 Visual analysis of health trends  
-- 🗣 Voice-based journaling prototype  
-- 📜 Ethical whitepaper accompanying the system
+[`data/cura_45_elderly_health_data.csv`](data/cura_45_elderly_health_data.csv) has 2,700 daily logs: 45 elderly clergy over 60 days. Each log records age, heart rate, blood pressure, mood, activity level, medication taken and a spiritual reflection.
 
 ---
 
-## 🧪 Data (Simulated)
-
-The dataset includes daily logs from **45 elderly clergy members** with:
-- Age, Sex, Residence
-- Blood Pressure (SBP/DBP)
-- Glucose, Pulse, SPO2
-- Energy levels, Mood scores
-
-📁 `data/cura_45_elderly_health_data.csv`
-
----
-
-## 🧠 Features
-
-- ✅ Simple **Streamlit dashboard**
-- 📊 Visual summaries for each health metric
-- 🧘🏽 Mood and energy tracking
-- 🔐 No personal identifiers (privacy-aware)
-- 📖 Built-in ethical rationale (see whitepaper)
-
----
-
-## 📂 Project Structure
+## 🚀 Run it
 
 ```bash
+git clone https://github.com/Temela/CURA.git
+cd CURA
+pip install -r requirements.txt
+streamlit run app/CURA_app.py
+```
+
+---
+
+## 📂 Project structure
+
+```
 CURA/
-│
-├── data/
-│   └── cura_45_elderly_health_data.csv
-│
-├── app/
-│   └── CURA_app.py  ← Launch dashboard with `streamlit run CURA_app.py`
-│
-├── notebooks/
-│   └── CURA_Health_Data_Analysis.ipynb
-│
-├── figures/
-│   └── [summary charts + visual insights]
-│
-└── docs/
-    └── CURA_HCC_Ethics_Whitepaper.md
+├── app/CURA_app.py
+├── data/cura_45_elderly_health_data.csv
+├── docs/CURA_HCC_Ethics_Whitepaper.md
+├── notebooks/CURA_Health_Data_Analysis.ipynb
+└── requirements.txt
 ```
 
 ---
@@ -95,18 +66,7 @@ CURA/
 - Prioritizes **transparency**, **data dignity**, and **contextual care**
 - Grounded in Catholic social teaching and HCC research
 
-See full write-up: [`docs/CURA_HCC_Ethics_Whitepaper.md`](./docs/CURA_HCC_Ethics_Whitepaper.md)
-
----
-
-## 🚀 Run the App Locally
-
-Install Streamlit and run:
-
-```bash
-pip install -r requirements.txt
-streamlit run app/CURA_app.py
-```
+See full write-up: [`docs/CURA_HCC_Ethics_Whitepaper.md`](docs/CURA_HCC_Ethics_Whitepaper.md)
 
 ---
 
@@ -115,15 +75,6 @@ streamlit run app/CURA_app.py
 If you're citing this project, please use:
 
 > TChiemela, ND. (2025). *CURA: Compassionate Health Monitoring Platform for Elderly Clergy*. GitHub. https://github.com/Temela/CURA
-
----
-
-## 📥 Quick Access
-
-- 📓 [Jupyter Notebook](./CURA_Health_Data_Analysis.ipynb)  
-- 📄 [Ethical Design Whitepaper](./CURA_HCC_Ethics_Whitepaper.md)  
-- 🖥️ [Streamlit App Code](./CURA_app.py)  
-- 📈 [Sample Dataset](./data/cura_45_elderly_health_data.csv)
 
 ---
 
